@@ -1,7 +1,7 @@
  #include <iostream>
 using namespace std;
 //Problem1
-int main() {
+//int main() {
 //     int intNumber=25;
 //     float floatNumber=3.14;
 //     double doubleNumber=45.1234;
